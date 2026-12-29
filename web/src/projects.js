@@ -125,5 +125,5 @@ export const SKILLS = [
   },
 ]
 
-export const EMAIL = 'ugohbg+portfolio@gmail.com'
+export const EMAIL = 'ugohombourger@gmail.com'
 export const GITHUB = 'https://github.com/ugohr'
